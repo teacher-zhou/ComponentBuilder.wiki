@@ -1,4 +1,4 @@
-# ComponentBuilder
+## ComponentBuilder
 这是一个 Blazor 组件框架，让你轻松地使用 RenderTreeBuilder 来创建组件库。为什么要使用 RenderTreeBuilder 来创建组件？RenderTreeBuilder 是 Blazor 组件的底层逻辑，可以编写复杂的逻辑代码来创建组件，比如动态 HTML 标记，动态 CSS 样式，动画效果。
 		
 ComponentBuilder 可以轻松地帮你完成一个组件的创建，只需要设置参数的 CssClassAttribute 特效，即可生效相应的 CSS 样式。同样地，ComponentBuilder 将常用的方法进行了常规化封装，用起来简单且强大。
